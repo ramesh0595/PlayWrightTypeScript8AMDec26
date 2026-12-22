@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","5749","Register Invalid-To validate the registration functionallity","","2026-12-14","skipped","2026-12-14","","","",""
+"","5702","Register Valid-To validate the registration functionallity","","2026-12-14","skipped","2026-12-14","","","",""
+"","6018","Login Valid-To validate the login functionallity with valid Credentials","","2026-12-14","skipped","2026-12-14","","","",""
+"","6300","Login Invalid-To validate the login functionallity with Invalid Credentials","","2026-12-14","skipped","2026-12-14","","","",""
