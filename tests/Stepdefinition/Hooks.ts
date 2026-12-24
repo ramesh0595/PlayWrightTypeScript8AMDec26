@@ -11,6 +11,9 @@ Before(async function () {
 });
 
 After(async function (Scenario) {
+  console.log("-------Test Execution Ended----------");
+  await this.page.screenshot({ path: "tests/Screenshots/image.png" });
+  await this.page.screenshot({ path: `tests/Screenshots/${Date.now()}.png` });
   //take only failed Scenarios
   if (Scenario.result?.status === Status.FAILED) {
     const scenarioName = Scenario.pickle.name
@@ -23,10 +26,6 @@ After(async function (Scenario) {
     await this.attach(screenshot, "image/png");
   }
   await baseUtils.browserClose(this.browser);
-
-  console.log("-------Test Execution Ended----------");
-  await this.page.screenshot({ path: "tests/Screenshots/image.png" });
-  await this.page.screenshot({ path: `tests/Screenshots/${Date.now()}.png` });
 
   //take screenhot all passed and failed scenarios
   const scenarioName = Scenario.pickle.name
